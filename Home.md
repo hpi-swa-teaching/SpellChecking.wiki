@@ -1,3 +1,3 @@
-Welcome to Squeak SpellChecker Wiki!
+Welcome to the Squeak SpellChecker Wiki!
 
 
